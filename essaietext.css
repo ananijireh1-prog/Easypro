@@ -1,0 +1,133 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    margin: 15px 80px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.logo a{
+    color: white;
+    background-color: #9B88FC;
+    border-radius: 10px;
+    font-size: 3em; 
+    text-decoration: none;
+    font-weight: bold; 
+    padding: 5px;
+}
+nav{
+    width: 100%;
+    padding: 5px;
+}
+nav ul{
+     display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+li a{
+    font-size: 20px;
+    text-decoration: none;
+}
+.L2 {
+    background-color: white;
+    border-radius: 10px;
+}
+.L2 a{
+    background-color: white;
+    border: 2px solid #9B88FC;
+    border-radius: 35px;
+    padding: 10px;
+}
+.L2 a:hover{
+    background-color: #9B88FC;
+    border: 2px solid #9B88FC;
+    border-radius: 35px;
+    padding: 10px;
+    color: white;
+}
+.L3 a{
+    background-color: #9B88FC;
+    border: 2px solid #9B88FC;
+    border-radius: 30px;
+    padding: 10px;
+}
+.L3 a:hover{
+    background-color: white;
+    border: 2px solid #9B88FC;
+    border-radius: 35px;
+    padding: 10px;
+}
+.milieu{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background-color: #EEEBFE;;
+    border-radius: 30px;
+    margin: 30px auto;
+    width: 87%;
+}
+.gauche{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px;
+    gap: 25px;
+
+}
+.droite{
+}
+h1{
+    font-size: 4em;
+    font-weight: bold;
+}
+.divgauche1 span{
+    color: #6550D1;
+    font-weight: bold;
+    font-size: 30px;
+}
+.divgauche1 p{
+    font-size: 25px;
+    margin-top: 10px;
+}
+.divgauche2{
+    display: flex;
+    width: 50%;
+    justify-content: space-between;
+}
+.lien1{
+    background-color: #9B88FC;
+    border: 2px solid #9B88FC;
+    border-radius: 30px;
+    padding: 10px;
+    font-size: 20px;
+    text-decoration: none;
+}
+.lien1:hover{
+    background-color: white;
+    border: 2px solid #9B88FC;
+    border-radius: 35px;
+    padding: 10px;
+}
+.lien2{
+    background-color: white;
+    border: 2px solid #9B88FC;
+    border-radius: 35px;
+    padding: 10px;
+    font-size: 20px;
+    text-decoration: none;
+}
+.lien2:hover{
+    background-color: #9B88FC;
+    border: 2px solid #9B88FC;
+    border-radius: 35px;
+    padding: 10px;
+    color: white;
+}
+.bas{
+    font-size: 3em;
+    font-weight: bold;
+    margin: 15px 80px;
+}
